@@ -9,11 +9,11 @@ const getUsuarios = async () => {
     return await usuarios
 }
 
-const getUsuarioById = async (id) => {
+/*const getUsuarioById = async (id) => {
     const { id } = req.params
     const userId = usuarios.find((e) =>  e.id == id)
     return await userId
-}
+}*/
 
 const postUsuarios = async (user) => {
     usuarios.push(user)
@@ -47,7 +47,7 @@ const patchUsuarios = async (id, user) => {
 
 export default {
     getUsuarios,
-    getUsuarioById,
+    //getUsuarioById,
     postUsuarios,
     putUsuarios,
     patchUsuarios

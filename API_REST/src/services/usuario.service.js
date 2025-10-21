@@ -5,10 +5,10 @@ const getUsuarios = async () => {
     return usuarios
 }
 
-const getUsuarioById = async (id) => {
+/*const getUsuarioById = async (id) => {
     const user = await usuarioModel.getUsuarioById(id)
     return user
-}
+}*/
 
 const postUsuarios = async (user) => {
     const data = await usuarioModel.postUsuarios(user)
@@ -27,7 +27,7 @@ const patchUsuarios = async (id, user) => {
 
 export default {
     getUsuarios,
-    getUsuarioById,
+    //getUsuarioById,
     postUsuarios,
     putUsuarios,
     patchUsuarios
